@@ -8,7 +8,7 @@
   "scanned_file_count": 44,
   "sensitive_pattern_matches": [],
   "reviewed_data_projection": "Aggregate counts and allowlisted numeric outcomes only; no expert free text, timestamps, prompts, company source, or credentials",
-  "license_status": "Awaiting author selection; public access does not assign a reuse license",
+  "license_status": "MIT; explicitly approved by the author",
   "fresh_checkout": {
     "tested_commit": "4f5410579d7878a22020fb8f6279f94a35c72dfe",
     "dependency_install": "npm ci --ignore-scripts",
@@ -16,5 +16,6 @@
     "analysis_tests_passed": 5,
     "example_passed": true,
     "tool_file_hashes_verified": 34
-  }
+  },
+  "license_revision": "1.0.1: license and publication metadata only; implementation and data unchanged"
 }

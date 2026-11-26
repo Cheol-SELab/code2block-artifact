@@ -14,11 +14,11 @@
   "tool_files": {
     "package-lock.json": {
       "source_sha256": "09098329213d413e8fb6132c281764d74b149259028dc61a61aa0655b8ed2700",
-      "public_sha256": "3592d4123f3a433604443c8eea138e3543476d7e53f03cb2baae8f24e7e91dbd"
+      "public_sha256": "3fdc520e91a3ed94a3f6b09c7f629a9ebf11c89134feff78ba372c7eef4618a5"
     },
     "package.json": {
       "source_sha256": "cffed5f0fcf186bd0f5592d6041d6149068731ade8441a9fc7e72ed1de6e65ed",
-      "public_sha256": "e270bb53918398fe62844e9f70d04d6df81edb71a84ceb2113b1b934ee6c7e8a"
+      "public_sha256": "2872715fba8b6ec224f71acbd5285b5bb8ade1c99868ab5b0a6127ddc44cded8"
     },
     "lib/coarsen.js": {
       "source_sha256": "cd4ed4f876b1bb983ac216ad1ecdb363f279acdb384c4b9d8d768b8455696e61",

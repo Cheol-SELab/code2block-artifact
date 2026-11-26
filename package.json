@@ -1,7 +1,7 @@
 {
   "name": "code2block-artifact",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Research artifact: deterministic recovery of software interactions as SysML v2 block models",
   "type": "commonjs",
   "dependencies": {
@@ -15,5 +15,6 @@
     "test": "node tests/test-code2block.js",
     "example": "node scripts/code2block.js tests/fixtures/code2block/sample --out output/example --no-workspace-scan --lang en",
     "recompute": "python analysis/recompute.py"
-  }
+  },
+  "license": "MIT"
 }

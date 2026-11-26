@@ -9,6 +9,7 @@ authors:
     given-names: Cheol Young
   - family-names: Lee
     given-names: Joongyoon
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-11-26
 repository-code: "https://github.com/Cheol-SELab/code2block-artifact"
+license: MIT

@@ -56,4 +56,4 @@ The accompanying manuscript is an author draft prepared for Software. A journal 
 
 ## License and access
 
-Repository access is public. A reuse license is awaiting the authors' selection; no additional reuse permission is granted here. Third-party dependencies retain their own licenses and are fetched using the pinned npm lockfile.
+The source code and associated documentation are available under the [MIT License](LICENSE). Third-party dependencies retain their own licenses and are fetched using the pinned npm lockfile.
