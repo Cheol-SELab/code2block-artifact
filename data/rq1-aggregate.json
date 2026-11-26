@@ -1,0 +1,120 @@
+{
+  "scope": "Archived sufficient statistics; conditional on the observed sample and aggregation rules.",
+  "population": {
+    "common_paired_both": 207,
+    "a_only": 11,
+    "common_unpaired": 14,
+    "common_paired_b_only": 13,
+    "b_only_paired": 76,
+    "b_only_unpaired": 66,
+    "common_paired_a_only": 2
+  },
+  "sampled": {
+    "common_paired_both": {
+      "correct": 19,
+      "total": 22
+    },
+    "a_only": {
+      "correct": 0,
+      "total": 11
+    },
+    "common_unpaired": {
+      "correct": 2,
+      "total": 2
+    },
+    "common_paired_b_only": {
+      "correct": 2,
+      "total": 2
+    },
+    "b_only_paired": {
+      "correct": 10,
+      "total": 16
+    },
+    "b_only_unpaired": {
+      "correct": 6,
+      "total": 7
+    },
+    "common_paired_a_only": {
+      "correct": 0,
+      "total": 0
+    }
+  },
+  "archived_point_estimates": {
+    "B_paired": 0.8083538083538084,
+    "A_paired": 0.8637451065680731,
+    "diff_paired": -0.055391298214264695,
+    "B_correct": 239.27272727272728,
+    "A_correct": 180.52272727272728,
+    "diff_correct": 58.75,
+    "B_incl_test": 0.6683595733875064,
+    "A_incl_test": 0.6119414483821264,
+    "B_unpaired": 0.8819686411149825,
+    "A_unpaired": 0.7105263157894737,
+    "B_all": 0.8243231636088779,
+    "A_all": 0.8401729849098271,
+    "B_all_incl_test": 0.6924314574314575,
+    "A_all_incl_test": 0.6015151515151516,
+    "nB": 296,
+    "nA": 209,
+    "nBu": 82,
+    "nAu": 38
+  },
+  "archived_ci95": {
+    "B_paired": [
+      0.6808968058968059,
+      0.9197635135135135
+    ],
+    "A_paired": [
+      0.7083333333333333,
+      1.0
+    ],
+    "diff_paired": [
+      -0.13016474694106261,
+      0.02001225072397317
+    ],
+    "B_correct": [
+      201.54545454545456,
+      272.25
+    ],
+    "A_correct": [
+      148.04166666666666,
+      209.0
+    ],
+    "diff_correct": [
+      39.75,
+      77.58333333333334
+    ],
+    "B_incl_test": [
+      0.5629761300152362,
+      0.7604748603351955
+    ],
+    "A_incl_test": [
+      0.5018361581920904,
+      0.7084745762711865
+    ],
+    "B_unpaired": [
+      0.6509872241579558,
+      0.9989837398373984
+    ],
+    "A_unpaired": [
+      0.6392543859649122,
+      0.7105263157894737
+    ],
+    "B_all": [
+      0.714191232048375,
+      0.9206929360438133
+    ],
+    "A_all": [
+      0.7020242914979756,
+      0.9554655870445344
+    ],
+    "B_all_incl_test": [
+      0.599920634920635,
+      0.7733820662768032
+    ],
+    "A_all_incl_test": [
+      0.5026086956521738,
+      0.6840579710144927
+    ]
+  }
+}

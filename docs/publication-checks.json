@@ -1,0 +1,12 @@
+{
+  "scope": "Local packaging verification, not new empirical evaluation",
+  "date": "2026-11-26",
+  "tool_assertions_passed": 268,
+  "tool_assertions_failed": 0,
+  "analysis_tests_passed": 5,
+  "example": "3 blocks, 3 interfaces, 4 items; tree-sitter extractor",
+  "scanned_file_count": 44,
+  "sensitive_pattern_matches": [],
+  "reviewed_data_projection": "Aggregate counts and allowlisted numeric outcomes only; no expert free text, timestamps, prompts, company source, or credentials",
+  "license_status": "Awaiting author selection; public access does not assign a reuse license"
+}

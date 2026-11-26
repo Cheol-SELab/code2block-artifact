@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this research artifact and the associated author manuscript."
+title: "Code2Block: Deterministic Recovery of Heterogeneous Software Interactions as SysML v2 Block Models"
+type: software
+authors:
+  - family-names: Park
+    given-names: Sung-Chan
+  - family-names: Park
+    given-names: Cheol Young
+  - family-names: Lee
+    given-names: Joongyoon
+version: 1.0.0
+date-released: 2026-11-26
+repository-code: "https://github.com/Cheol-SELab/code2block-artifact"
